@@ -1,0 +1,10 @@
+# Credenciais nunca devem ser commitadas
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
+strava-secrets.json
+node_modules/
+.DS_Store

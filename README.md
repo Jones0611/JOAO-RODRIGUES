@@ -1,141 +1,101 @@
-<div align="center">
+# João Rodrigues - Site oficial de corrida
 
-# 🏃‍♂️ João Rodrigues — Feito de Movimento
+Site público e gratuito, pronto para GitHub Pages. Mantém o design original, os cupons, os links sociais e a calculadora de ritmo. A seção "Minha evolução" traz as estatísticas compartilhadas por você em 27/11/2026.
 
-### Não é só sobre correr. É sobre continuar em movimento.
+## Arquivos que devem ir para a raiz do repositório
 
-Um espaço para compartilhar minha trajetória na corrida, minha evolução, os treinos, os desafios e um pouco da vida real entre um quilômetro e outro.
+- `index.html` - página principal (substitui a anterior).
+- `dados-corrida.json` - números e melhores marcas que você controla.
+- `dados-corrida.js` - carrega o JSON no navegador.
+- `extras.js` - Everest, desafio "Corra contra o João", projeção de maratona, trajeto GPX e marcador de km no topo.
+- `strava-embed.html` - OPCIONAL. A seção do feed vazio saiu do site; o arquivo só serve se você quiser colocar o embed oficial do Strava de volta.
+- `assets/correndo.jpg` - sua fotografia, hospedada no próprio GitHub Pages.
+- `.nojekyll` - permite servir os arquivos estáticos sem processamento do Jekyll.
+- `.gitignore` - evita adicionar arquivos comuns de credenciais por engano.
 
-[**🌐 Visitar meu site**](https://jones0611.github.io/JOAO-RODRIGUES/) · [**🏅 Meu Strava**](https://www.strava.com/athletes/61749459) · [**📸 Instagram**](https://www.instagram.com/rodrigues.joaov/)
+## Novidades desta versão
 
-![GitHub Pages](https://img.shields.io/badge/Hospedagem-GitHub%20Pages-222222?logo=github&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Responsivo](https://img.shields.io/badge/Layout-Responsivo-78A22F)
+- **Corra contra o João** (`#desafio`): o visitante escolhe 1 km, 5 km, 10 km ou meia, digita o tempo dele e vê uma corrida animada contra os seus recordes. Os recordes vêm de `dados-corrida.json`: se você melhorar uma marca lá, o desafio muda sozinho. O tempo do visitante não é enviado nem guardado.
+- **Projeção de maratona**: fórmula de Riegel aplicada ao seu 10 km e à sua meia. É estimativa, e o texto do site avisa isso.
+- **Everest**: no lugar da barra "ano x histórico", sua elevação aparece medida em Everests (8.849 m), calculada a partir do JSON.
+- **Marcador de km**: a barra do topo agora mostra um "km" de 0 a 42,2 conforme a página é rolada.
+- **Aviso de publicidade** nos cupons. Confira se o texto ("posso receber algum benefício") descreve de fato o seu acordo com as marcas e ajuste se precisar.
+- A seção do feed do Strava ainda sem configuração foi removida (o card do Strava na seção "Meu universo" continua).
 
-</div>
+## Trajeto real da corrida de 33 km (opcional)
 
----
+1. No Strava, abra a atividade, clique em `...` e use **Exportar GPX**.
+2. Renomeie o arquivo para `corrida-33km.gpx` e coloque em `assets/`.
+3. Faça commit. O site desenha o trajeto (sem mapa de fundo) dentro do card "Treino em destaque", com animação.
 
-## 💚 Sobre o projeto
+Sem o arquivo, o trajeto simplesmente não aparece. Por privacidade, o site corta automaticamente os primeiros e os últimos 300 m do trajeto (onde costuma ficar a sua casa); o valor está em `GPX_TRIM_M`, no `extras.js`.
 
-Este é meu cantinho na internet para mostrar que **cada treino conta e cada passo tem sua história**.
+## Publicar no GitHub Pages
 
-O site reúne meus melhores momentos na corrida, recordes pessoais, números da minha jornada, links para acompanhar minhas atividades e ferramentas úteis para quem também gosta de correr. Tudo com uma identidade visual própria, pensado para funcionar no celular e no computador.
+O site original indica o repositório `jones0611/JOAO-RODRIGUES`. Este pacote não altera o repositório automaticamente.
 
-> **Corre. Respira. Repete.** O importante é seguir no seu ritmo.
+1. Abra o repositório no GitHub, de preferência fazendo um backup da versão anterior.
+2. Coloque **todos** os arquivos e pastas deste pacote na raiz, mantendo os nomes (inclusive `index.html`).
+3. Faça o commit. Confirme em **Settings > Pages** que a origem está como `Deploy from a branch`, branch `main` (ou a branch do seu site), pasta `/(root)`.
+4. Acesse: https://jones0611.github.io/JOAO-RODRIGUES/
 
-## ✨ O que você encontra por aqui
-
-| Seção | O que oferece |
-| :--- | :--- |
-| 🏃 **Minha evolução** | Estatísticas do ano e números acumulados da minha trajetória. |
-| 🏆 **Melhores marcas** | Recordes pessoais em distâncias de 400 m até 30 km. |
-| 📍 **Corrida em destaque** | Um registro especial de 33 km, com ritmo, tempo e elevação. |
-| 🧡 **Strava** | Acesso ao meu perfil e espaço para incorporar o feed oficial de atividades. |
-| 🎁 **Cupons** | Códigos promocionais de parceiros, com botão para copiar. |
-| ⏱️ **Calculadora de ritmo** | Cálculo de pace, tempo previsto e parciais para diferentes distâncias. |
-| 📲 **Contato e redes sociais** | Links para acompanhar meus conteúdos e entrar em contato. |
-
-## 📊 Minha jornada em números
-
-*Dados compartilhados em 27/11/2026 — sujeitos a atualização manual no site.*
-
-| Indicador | Em 2026 | Histórico total |
-| :--- | ---: | ---: |
-| 🏃 Atividades | **124** | **324** |
-| 📏 Distância | **1.255,9 km** | **2.496,4 km** |
-| ⏳ Tempo em atividade | **125h 49min** | **275h 22min** |
-| ⛰️ Elevação | **8.503 m** | **20.795 m** |
-
-### 🥇 Alguns recordes pessoais
-
-| Distância | Marca |
-| :--- | ---: |
-| 1 km | **4:08** |
-| 5 km | **22:39** |
-| 10 km | **47:16** |
-| Meia maratona | **1:43:26** |
-| 30 km | **2:55:57** |
-
-Os demais recordes também estão disponíveis no site.
-
----
-
-## 🚀 Acesse o site
-
-**👉 [jones0611.github.io/JOAO-RODRIGUES](https://jones0611.github.io/JOAO-RODRIGUES/)**
-
-O acesso é público e gratuito. Quem quiser acompanhar minha jornada não precisa criar conta no site.
-
-## 🧰 Tecnologias
-
-O projeto foi desenvolvido como um **site estático**, sem necessidade de servidor próprio, banco de dados, Docker ou instalação de dependências:
-
-- **HTML5:** estrutura das páginas e conteúdo.
-- **CSS3:** estilo, identidade visual, animações e versão responsiva.
-- **JavaScript:** calculadora, interações e carregamento das estatísticas locais.
-- **JSON:** armazenamento dos números e recordes exibidos no site.
-- **GitHub Pages:** hospedagem e publicação.
-
-### 📂 Estrutura de arquivos
-
-```text
-JOAO-RODRIGUES/
-├── index.html            # Página principal
-├── dados-corrida.json    # Estatísticas e recordes pessoais
-├── dados-corrida.js      # Carregamento dos dados no navegador
-├── strava-embed.html     # Espaço para o feed oficial do Strava
-├── assets/
-│   └── correndo.jpg      # Foto utilizada no site
-├── .nojekyll             # Configuração de publicação estática
-├── .gitignore            # Arquivos que não devem ser versionados
-└── README.md             # Documentação do projeto
-```
-
-## 💻 Como executar localmente
-
-Com o Python instalado, abra o terminal na pasta do projeto e execute:
+Se preferir utilizar Git local, clone o repositório, copie o conteúdo do ZIP para dentro dele e execute:
 
 ```bash
-python -m http.server 8000
+git add index.html dados-corrida.json dados-corrida.js extras.js strava-embed.html assets/correndo.jpg .nojekyll .gitignore
+git commit -m "Adiciona painel de corrida e espaço para o feed oficial do Strava"
+git push origin main
 ```
 
-No Windows, também pode utilizar `py -m http.server 8000`.
+Troque `main` se o seu repositório usar outra branch.
 
-Depois, abra **http://localhost:8000** no navegador.
+## Atualizar seus números públicos
 
-> Use um servidor local para testar: ao abrir `index.html` diretamente por `file://`, o navegador pode bloquear a leitura de `dados-corrida.json`.
+Edite `dados-corrida.json` no GitHub. Os campos são: `ano_atual`, `historico`, `recordes` e `destaque`. Os números no HTML são apenas um fallback inicial e são substituídos pelo JSON quando o site é aberto via HTTP. O arquivo não é sincronizado automaticamente com a API do Strava.
 
-## 🌍 Como publicar no GitHub Pages
+Exemplo: altere `ano_atual.distancia_km` de `1255.9` para `1280.4`, atualize `referencia` e faça commit. Quando a página carregar o arquivo novo, a distância e a barra comparativa mudam. Não altere o formato JSON nem use vírgula dentro de números: `1280.4` é correto.
 
-1. Envie os arquivos do projeto para a **raiz do repositório**.
-2. Acesse **Settings → Pages** no GitHub.
-3. Em **Build and deployment**, escolha **Deploy from a branch**.
-4. Selecione a branch `main` e a pasta `/(root)`.
-5. Salve e aguarde a publicação do GitHub Pages.
+Não foi inventada quilometragem por mês nem meta anual. As marcas e os totais foram transcritos das imagens fornecidas.
 
-## 🔄 Atualização das estatísticas e do Strava
+## Ativar a atualização automática das atividades visíveis aos fãs
 
-**Estatísticas e recordes:** os números exibidos vêm do arquivo `dados-corrida.json`. Para atualizá-los, basta editar esse arquivo e fazer um novo commit. **Esses contadores não são sincronizados automaticamente com a API do Strava.**
+O Strava oferece uma incorporação OFICIAL para o feed de atividades recentes ou o resumo semanal. Ela pode ser mostrada no site sem copiar seus dados pela API.
 
-**Atividades recentes:** o projeto inclui o arquivo `strava-embed.html`, preparado para receber o **código de incorporação oficial do Strava**. Após inserir esse código, o feed pode mostrar novas atividades conforme as configurações de privacidade e a disponibilidade do widget do Strava. **A incorporação ainda precisa ser configurada pelo proprietário.**
+1. No computador, acesse seu perfil Strava logado.
+2. Role abaixo das estatísticas e clique em **Share your Activities / Compartilhe suas atividades**.
+3. Copie o código da opção **Recent Runs** (corridas recentes) ou **Last Week** (resumo da semana).
+4. No GitHub, edite o arquivo `strava-embed.html`.
+5. Substitua o bloco `<div class="embed-empty"> ... </div>` pelo código oficial exato do Strava (incluindo os elementos `<script>` ou `<iframe>` caso estejam no código original).
+6. Faça commit e abra o site publicado. Depois disso, **o próprio Strava atualiza o feed** quando novas atividades elegíveis são registradas. Podem existir atrasos.
 
-🔒 **Segurança:** nenhuma senha, `Client Secret`, `Access Token` ou `Refresh Token` deve ser incluído no repositório público.
+ATENÇÃO: os widgets mostram apenas o que as configurações do perfil e das atividades permitirem. Verifique se as atividades que deseja divulgar estão públicas. A integração de terceiros pode incluir cookies ou outras tecnologias da plataforma.
 
----
+Se preferir, você pode deixar o espaço ainda não configurado: os visitantes terão um botão funcionando para acessar seu perfil.
 
-## 🤝 Bora acompanhar essa jornada?
+## Por que não criamos um bot para atualizar os contadores públicos via API?
 
-Se você curte corrida, desafios, vida real e evolução sem comparação, será muito bem-vindo por aqui.
+A API do Strava passou a restringir a exibição dos dados de um atleta ao próprio usuário que os autorizou. Publicar os dados coletados da API em uma página que qualquer fã vê não atende a essa regra. Por isso, este pacote separa:
 
-<div align="center">
+- **Estatísticas autorais do atleta:** números que você fornece diretamente no JSON, como uma vitrine pública.
+- **Feed incorporado:** widget publicado e atualizado pelo Strava, conforme as próprias permissões.
 
-**[🌐 Site](https://jones0611.github.io/JOAO-RODRIGUES/) · [🧡 Strava](https://www.strava.com/athletes/61749459) · [📸 Instagram](https://www.instagram.com/rodrigues.joaov/)**
+Fontes oficiais (consultadas em novembro/2026):
+- https://www.strava.com/legal/api
+- https://www.strava.com/legal/api_policy
+- https://support.strava.com/pt-BR/articles/15402053-compartilhando-suas-atividades-e-rotas-com-uma-incorporacao-do-strava
 
-**Um treino de cada vez. Um passo além. 💚**
+## Segurança
 
-Feito com dedicação e muitos quilômetros por **João Rodrigues**.
+**Não coloque Client Secret, Access Token, Refresh Token ou senhas em arquivos do repositório.** A imagem de configuração de API compartilhada anteriormente mostrava credenciais. Se foram expostas em locais públicos, regenere/revogue essas credenciais pela configuração do Strava.
 
-</div>
+O site público não precisa de credenciais OAuth nem GitHub Actions. Ele funciona como site estático no GitHub Pages. Não há backend e os visitantes não precisam entrar com usuário ou senha.
+
+## Validação
+
+Para testar localmente, rode na pasta do projeto:
+
+```bash
+python3 -m http.server 8000
+```
+
+Abra http://localhost:8000 no navegador. Abrir o HTML diretamente pelo disco (`file://`) pode impedir que o JSON seja lido; nesse caso os valores iniciais continuarão visíveis no HTML.
