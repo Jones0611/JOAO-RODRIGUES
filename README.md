@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/correndo.jpg" alt="João Rodrigues correndo" width="310" />
-
 # 🏃‍♂️ João Rodrigues — Feito de Movimento
 
 ### Não é só sobre correr. É sobre continuar em movimento.
