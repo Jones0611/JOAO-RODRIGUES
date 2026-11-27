@@ -1,0 +1,73 @@
+{
+  "referencia": "Dados compartilhados pelo atleta em 27/11/2026",
+  "ano": 2026,
+  "ano_atual": {
+    "atividades": 124,
+    "distancia_km": 1255.9,
+    "tempo": "125h 49min",
+    "elevacao_m": 8503
+  },
+  "historico": {
+    "atividades": 324,
+    "distancia_km": 2496.4,
+    "tempo": "275h 22min",
+    "elevacao_m": 20795
+  },
+  "recordes": [
+    {
+      "distancia": "400 m",
+      "tempo": "1:30"
+    },
+    {
+      "distancia": "1/2 milha",
+      "tempo": "3:11"
+    },
+    {
+      "distancia": "1 km",
+      "tempo": "4:08"
+    },
+    {
+      "distancia": "1 milha",
+      "tempo": "6:51"
+    },
+    {
+      "distancia": "2 milhas",
+      "tempo": "14:20"
+    },
+    {
+      "distancia": "5 km",
+      "tempo": "22:39"
+    },
+    {
+      "distancia": "10 km",
+      "tempo": "47:16"
+    },
+    {
+      "distancia": "15 km",
+      "tempo": "1:12:03"
+    },
+    {
+      "distancia": "10 milhas",
+      "tempo": "1:17:44"
+    },
+    {
+      "distancia": "20 km",
+      "tempo": "1:37:50"
+    },
+    {
+      "distancia": "Meia maratona",
+      "tempo": "1:43:26"
+    },
+    {
+      "distancia": "30 km",
+      "tempo": "2:55:57"
+    }
+  ],
+  "destaque": {
+    "distancia_km": 33.0,
+    "ritmo": "5:51",
+    "tempo": "3:13:05",
+    "elevacao_m": 533
+  },
+  "strava_url": "https://www.strava.com/athletes/61749459"
+}
