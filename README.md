@@ -1,6 +1,5 @@
 # João Rodrigues - Site oficial de corrida
 
-Site público e gratuito, pronto para GitHub Pages. Mantém o design original, os cupons, os links sociais e a calculadora de ritmo. A nova seção "Minha evolução" traz as estatísticas compartilhadas por você em 27/11/2026.
 
 ## Arquivos que devem ir para a raiz do repositório
 
