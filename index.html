@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#d5fa47">
-  <meta name="description" content="O universo de Jo&atilde;o Rodrigues: corrida, rotina e vida real. Confira meus recordes, minha evolu&ccedil;&atilde;o, as corridas no Strava, cupons e a calculadora de ritmo.">
+  <meta name="description" content="O universo de Jo&atilde;o Rodrigues: corrida, rotina e vida real. Confira meus recordes, minha evolu&ccedil;&atilde;o, as corridas no Strava e meus cupons.">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -144,6 +144,17 @@
     @media(max-width:720px){.duel-section{padding:57px 0}.duel-form{grid-template-columns:1fr}.duel-go{width:100%}.duel-box{padding:19px}.duel-copy h2{font-size:48px}.marathon-time{font-size:46px}.mtn-row svg{width:70px}}
 
 
+
+    /* Editorial de transicao: proximo km */
+    .journey-section{padding:58px 0;background:#1a2419;color:var(--paper);border-top:1px solid #394635;border-bottom:1px solid #394635}
+    .journey-grid{display:flex;justify-content:space-between;gap:40px;align-items:center}
+    .journey-eyebrow{font-size:10px;letter-spacing:2px;font-weight:800;color:var(--lime);margin:0 0 15px}
+    .journey-eyebrow span{color:#809076;padding:0 6px}
+    .journey-section h2{font-size:clamp(35px,4.6vw,62px);letter-spacing:-2px;line-height:1.04;margin:0}
+    .journey-section h2 span{color:var(--lime)}
+    .journey-description{font-size:13px;color:#b9c4b3;line-height:1.8;margin:17px 0 0;max-width:540px}
+    .journey-section .btn{flex-shrink:0}
+    @media(max-width:720px){.journey-section{padding:48px 0}.journey-grid{align-items:flex-start;flex-direction:column;gap:26px}.journey-section h2{font-size:clamp(36px,9vw,52px)}.journey-section .btn{width:100%}}
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jo\u00e3o Rodrigues","url":"https://jones0611.github.io/JOAO-RODRIGUES/","image":"https://jones0611.github.io/JOAO-RODRIGUES/assets/correndo.jpg","sameAs":["https://www.instagram.com/rodrigues.joaov/","https://www.strava.com/athletes/61749459"]}</script>
 </head>
@@ -170,11 +181,11 @@
 <header class="site-header">
   <div class="wrap nav-row">
     <a class="brand" href="#inicio" aria-label="Jo&atilde;o Rodrigues, in&iacute;cio"><span class="brand-mark" aria-hidden="true">JR</span><span class="brand-name">JO&Atilde;O<br>RODRIGUES</span></a>
-    <nav class="nav-links" aria-label="Navega&ccedil;&atilde;o principal"><a href="#inicio" aria-current="location">In&iacute;cio</a><a href="#universo">Meu universo</a><a href="#evolucao">Minha evolu&ccedil;&atilde;o</a><a href="#desafio">Desafio</a><a href="#cupons">Cupons</a><a href="#ritmo">Seu ritmo</a></nav>
+    <nav class="nav-links" aria-label="Navega&ccedil;&atilde;o principal"><a href="#inicio" aria-current="location">In&iacute;cio</a><a href="#universo">Meu universo</a><a href="#evolucao">Minha evolu&ccedil;&atilde;o</a><a href="#cupons">Cupons</a></nav>
     <a class="btn btn-lime header-cta" href="https://www.instagram.com/rodrigues.joaov/" target="_blank" rel="noopener noreferrer">Me acompanha<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
-  <nav class="mobile-menu" id="mobile-menu" aria-label="Navega&ccedil;&atilde;o para celular" hidden><a href="#inicio">In&iacute;cio</a><a href="#universo">Meu universo</a><a href="#evolucao">Minha evolu&ccedil;&atilde;o</a><a href="#desafio">Corra contra o Jo&atilde;o</a><a href="#cupons">Meus cupons</a><a href="#ritmo">Calculadora de ritmo</a><a href="#contato">Vamos conversar<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></nav>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Navega&ccedil;&atilde;o para celular" hidden><a href="#inicio">In&iacute;cio</a><a href="#universo">Meu universo</a><a href="#evolucao">Minha evolu&ccedil;&atilde;o</a><a href="#cupons">Meus cupons</a><a href="#contato">Vamos conversar<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></nav>
 </header>
 <main id="conteudo">
   <section class="hero" id="inicio" aria-labelledby="hero-title">
@@ -292,46 +303,19 @@
       </div>
     </div>
   </section>
-  <section class="duel-section dark" id="desafio" aria-labelledby="duel-title">
-    <div class="wrap">
-      <div class="section-kicker"><span>03</span>Desafio</div>
-      <div class="duel-grid">
-        <div class="duel-copy">
-          <h2 class="display" id="duel-title">CORRA<br>CONTRA<br><span>O JO&Atilde;O.</span></h2>
-          <p>Escolha a prova, digite o seu melhor tempo e veja a largada. As marcas do Jo&atilde;o s&atilde;o as mesmas da se&ccedil;&atilde;o de recordes.</p>
-          <div class="marathon-card" id="marathon-card" hidden>
-            <span class="result-caption">E se eu corresse uma maratona hoje?</span>
-            <strong class="marathon-time" id="marathon-time">--</strong>
-            <p id="marathon-detail"></p>
-            <small>Proje&ccedil;&atilde;o pela f&oacute;rmula de Riegel a partir dos meus recordes. &Eacute; uma estimativa, n&atilde;o uma promessa: maratona pede treino espec&iacute;fico.</small>
-          </div>
-        </div>
-        <div class="duel-box">
-          <form id="duel-form" class="duel-form" novalidate>
-            <label class="input-label" for="duel-distance">Prova<select class="calc-input" id="duel-distance"></select></label>
-            <label class="input-label" for="duel-time">Seu melhor tempo<input class="calc-input" id="duel-time" type="text" inputmode="numeric" autocomplete="off" placeholder="mm:ss ou h:mm:ss" value="25:00" maxlength="9" aria-describedby="duel-error"></label>
-            <button type="submit" class="btn btn-lime duel-go"><span>Largar</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          </form>
-          <p id="duel-error" class="calc-error" role="alert" hidden></p>
-          <svg class="duel-track" id="duel-track" viewBox="0 0 600 300" role="img" aria-label="Pista de corrida com dois corredores: voc&ecirc; e o Jo&atilde;o">
-            <path id="lane-v" d="M300 40H450A110 110 0 0 1 450 260H150A110 110 0 0 1 150 40Z" fill="none" stroke="#58664a" stroke-width="2"/>
-            <path id="lane-j" d="M300 62H450A88 88 0 0 1 450 238H150A88 88 0 0 1 150 62Z" fill="none" stroke="#58664a" stroke-width="2"/>
-            <path d="M300 30V72" stroke="#d5fa47" stroke-width="3"/>
-            <text x="300" y="154" text-anchor="middle" fill="#9baa8f" font-family="monospace" font-size="12" letter-spacing="2">1 VOLTA = A PROVA TODA</text>
-            <g id="dot-j"><circle r="11" fill="#fc4c02"/><text text-anchor="middle" dy=".35em" font-size="10" font-weight="800" fill="#fff">J</text></g>
-            <g id="dot-v"><circle r="11" fill="#d5fa47"/><text text-anchor="middle" dy=".35em" font-size="10" font-weight="800" fill="#171d17">V</text></g>
-          </svg>
-          <div class="duel-clocks"><div><span class="result-caption">Voc&ecirc;</span><output id="clock-v">0:00</output></div><div><span class="result-caption">Jo&atilde;o</span><output id="clock-j">0:00</output></div></div>
-          <div class="duel-result" id="duel-result" role="status" aria-live="polite"></div>
-          <button class="copy-result" id="duel-share" type="button" hidden>Compartilhar meu resultado</button>
-          <p class="calc-note">Tempos em ritmo constante, s&oacute; para brincar. Seu tempo n&atilde;o &eacute; enviado nem guardado: tudo roda no seu navegador.</p>
-        </div>
+  <section class="journey-section dark" aria-labelledby="journey-title">
+    <div class="wrap journey-grid">
+      <div>
+        <p class="journey-eyebrow">A HIST&Oacute;RIA CONTINUA <span aria-hidden="true">/</span> UM KM DE CADA VEZ</p>
+        <h2 class="display" id="journey-title">O PR&Oacute;XIMO KM<br><span>AINDA EST&Aacute; POR VIR.</span></h2>
+        <p class="journey-description">Treinos, percursos, desafios e aprendizados. A jornada n&atilde;o termina na linha de chegada.</p>
       </div>
+      <a class="btn btn-lime" href="https://www.strava.com/athletes/61749459" target="_blank" rel="noopener noreferrer">Acompanhar no Strava <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </section>
   <section class="coupons-section" id="cupons" aria-labelledby="coupons-title">
     <div class="wrap">
-      <div class="section-kicker"><span>04</span>Meus cupons</div>
+      <div class="section-kicker"><span>03</span>Meus cupons</div>
       <div class="coupons-heading"><h2 class="display" id="coupons-title">COISA BOA<br>A GENTE COMPARTILHA.</h2><p><span class="publi-tag">PUBLI</span> Cupons de parcerias comerciais. Copie o c&oacute;digo e confira as condi&ccedil;&otilde;es na loja.</p></div>
       <div class="coupon-grid">
         <article class="coupon-card" aria-labelledby="brand-dr"><div class="coupon-card-header"><h3 class="brand-wordmark wordmark-dr" id="brand-dr" style="margin:0">dr. peanut</h3><span class="discount">10% OFF*</span></div><span class="coupon-label">SEU C&Oacute;DIGO</span><code class="coupon-code">DRRODRIGUESJOAOV</code><button class="btn btn-dark coupon-copy" data-coupon="DRRODRIGUESJOAOV" aria-label="Copiar cupom Dr Peanut"><span>Copiar cupom</span><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button><a class="shop-link" href="https://www.drpeanut.com.br/" target="_blank" rel="noopener noreferrer">Visitar loja<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
@@ -341,36 +325,6 @@
       <p class="coupon-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span><strong>Publicidade:</strong> estes cupons s&atilde;o parcerias comerciais e eu posso receber algum benef&iacute;cio quando voc&ecirc; compra com o meu c&oacute;digo. *Descontos sujeitos &agrave; validade, aos produtos eleg&iacute;veis e &agrave;s regras de cada marca. Confirme o valor no checkout; este site n&atilde;o valida os cupons em tempo real.</span></p>
     </div>
   </section>
-  <section class="pace-section dark" id="ritmo" aria-labelledby="pace-title">
-    <div class="wrap">
-      <div class="section-kicker"><span>05</span>Uma ferramenta para o seu pr&oacute;ximo km</div>
-      <div class="pace-grid">
-        <div class="pace-copy"><h2 class="display" id="pace-title">CADA CORRIDA<br>TEM O SEU<br><span>RITMO.</span></h2><p>Quanto tempo por quil&ocirc;metro? E quanto tempo at&eacute; a chegada? Troque a d&uacute;vida por uma conta simples.</p>
-          <svg class="track-graphic" viewBox="0 0 310 175" fill="none" aria-hidden="true"><g transform="rotate(-12 155 87)"><rect x="13" y="22" width="282" height="130" rx="65" stroke="#58664a"/><rect x="25" y="34" width="258" height="106" rx="53" stroke="#58664a"/><rect x="37" y="46" width="234" height="82" rx="41" stroke="#58664a"/><rect x="49" y="58" width="210" height="58" rx="29" stroke="#58664a"/><path d="M155 22H78a65 65 0 0 0 0 130h110" stroke="#d5fa47" stroke-width="3"/><circle cx="188" cy="152" r="5" fill="#d5fa47"/><path d="M215 23v35m5-35v35" stroke="#d5fa47"/><text x="126" y="95" fill="#d5fa47" font-family="monospace" font-size="12" letter-spacing="2">SEU RITMO</text></g></svg>
-          <div class="pace-footnote">Sem comparar com ningu&eacute;m.<br>Uma conta. O seu pr&oacute;ximo passo.</div>
-        </div>
-        <div class="calculator">
-          <div class="mode-tabs" role="tablist" aria-label="Tipo de c&aacute;lculo"><button type="button" role="tab" id="tab-pace" aria-selected="true" aria-controls="panel-pace" data-mode="pace">Descobrir meu ritmo</button><button type="button" role="tab" id="tab-time" aria-selected="false" aria-controls="panel-time" data-mode="time" tabindex="-1">Planejar meu tempo</button></div>
-          <form id="pace-form" novalidate>
-            <label class="input-label" for="distance">Dist&acirc;ncia</label>
-            <div class="distance-line"><div class="distance-input-wrap"><input class="calc-input" id="distance" name="distance" inputmode="decimal" type="text" value="10" autocomplete="off" aria-describedby="calc-error" maxlength="9"><span class="unit">km</span></div><div class="distance-presets" aria-label="Dist&acirc;ncias de refer&ecirc;ncia"><button type="button" data-distance="5" aria-pressed="false">5 km</button><button type="button" data-distance="10" aria-pressed="true">10 km</button><button type="button" data-distance="21.0975" aria-pressed="false" aria-label="Meia maratona, 21,0975 km">21,1 km</button><button type="button" data-distance="42.195" aria-pressed="false" aria-label="Maratona, 42,195 km">42,2 km</button></div></div>
-            <div id="panel-pace" role="tabpanel" aria-labelledby="tab-pace"><fieldset class="time-fields"><legend class="input-label">Tempo total</legend><div class="time-inputs"><label for="hours">HORAS<input class="calc-input" type="number" id="hours" min="0" max="99" step="1" value="0" inputmode="numeric"></label><label for="minutes">MINUTOS<input class="calc-input" type="number" id="minutes" min="0" max="59" step="1" value="50" inputmode="numeric"></label><label for="seconds">SEGUNDOS<input class="calc-input" type="number" id="seconds" min="0" max="59" step="1" value="0" inputmode="numeric"></label></div></fieldset></div>
-            <div id="panel-time" role="tabpanel" aria-labelledby="tab-time" hidden><fieldset class="time-fields"><legend class="input-label">Ritmo por quil&ocirc;metro</legend><div class="time-inputs pace-inputs"><label for="pace-minutes">MINUTOS<input class="calc-input" type="number" id="pace-minutes" min="0" max="59" step="1" value="5" inputmode="numeric"></label><label for="pace-seconds">SEGUNDOS<input class="calc-input" type="number" id="pace-seconds" min="0" max="59" step="1" value="0" inputmode="numeric"></label></div></fieldset></div>
-            <button type="submit" class="btn btn-lime calc-submit"><span id="calculate-label">Calcular meu ritmo</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-            <p id="calc-error" class="calc-error" role="alert" hidden></p>
-          </form>
-          <p class="pending-message" id="pending-message" hidden>Valores alterados. Calcule novamente para atualizar o resultado.</p>
-          <div class="calc-result" id="calc-result" aria-label="Resultado do c&aacute;lculo">
-            <div class="result-top"><div><span class="result-caption" id="result-caption">SEU RITMO M&Eacute;DIO</span><output class="result-number" id="result-number" for="distance hours minutes seconds">5:00</output><span class="result-unit" id="result-unit">min / km</span></div><div class="result-extra"><div><span id="secondary-label">TEMPO TOTAL</span><strong id="secondary-number">00:50:00</strong></div><div><span>VELOCIDADE M&Eacute;DIA</span><strong id="result-speed">12 km/h</strong></div></div></div>
-            <details class="result-details"><summary>Parciais de refer&ecirc;ncia<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><table class="splits-table"><caption class="sr-only">Tempo acumulado a ritmo constante</caption><thead><tr><th scope="col">Dist&acirc;ncia</th><th scope="col">Tempo acumulado</th></tr></thead><tbody id="splits-body"></tbody></table></details>
-            <button class="copy-result" id="copy-result" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar meu resultado</button>
-          </div>
-          <p class="calc-note">Valores iniciais de exemplo. Resultados arredondados ao segundo. C&aacute;lculo a ritmo constante, n&atilde;o uma previs&atilde;o de desempenho ou prescri&ccedil;&atilde;o de treino.</p>
-          <p id="calc-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
-        </div>
-      </div>
-    </div>
-  </section>
   <section class="contact-section" id="contato" aria-labelledby="contact-title">
     <div class="wrap contact-grid"><div><p class="eyebrow">A gente se encontra no caminho.</p><h2 class="display" id="contact-title">BORA PRO<br>PR&Oacute;XIMO KM?</h2></div><div class="contact-copy"><p>Uma conversa, uma ideia ou uma parceria.<br>O pr&oacute;ximo passo pode come&ccedil;ar no direct.</p><a class="btn btn-dark" href="https://www.instagram.com/rodrigues.joaov/" target="_blank" rel="noopener noreferrer">Falar comigo no Instagram<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><span class="contact-handle">@rodrigues.joaov &nbsp;/&nbsp; Nos vemos por l&aacute;.</span></div></div>
   </section>
@@ -378,9 +332,9 @@
 <footer class="site-footer dark">
   <div class="wrap"><div class="footer-top"><span class="footer-tagline">Corrida. Rotina. Vida real.</span><nav class="footer-links" aria-label="Redes e atalhos"><a href="https://www.instagram.com/rodrigues.joaov/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a><a href="https://www.strava.com/athletes/61749459" target="_blank" rel="noopener noreferrer">Strava &nearr;</a><a href="#evolucao">Meus n&uacute;meros</a><a href="#cupons">Meus cupons</a><a href="#inicio">Voltar ao topo &uarr;</a></nav></div><div class="footer-wordmark" aria-hidden="true">JO&Atilde;O RODRIGUES<span style="color:var(--lime)">.</span></div><div class="footer-bottom"><span>&copy; <span id="year">2026</span> Jo&atilde;o Rodrigues. Feito de movimento.</span><div class="footer-actions"><button id="about-site" type="button">Sobre este site</button><button id="share-site" type="button">Compartilhar<svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></button></div></div></div>
 </footer>
-<noscript><div class="noscript">Os links do site funcionam sem JavaScript. Para usar a calculadora e copiar os cupons com um clique, ative o JavaScript. Os c&oacute;digos tamb&eacute;m podem ser selecionados e copiados manualmente.</div></noscript>
+<noscript><div class="noscript">Os links do site funcionam sem JavaScript. Para copiar os cupons com um clique, ative o JavaScript. Os c&oacute;digos tamb&eacute;m podem ser selecionados e copiados manualmente.</div></noscript>
 <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
-<dialog id="privacy-dialog" aria-labelledby="privacy-title"><div class="dialog-top"><h2 id="privacy-title">Sobre este site</h2><button class="dialog-close" data-close-dialog aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><p>Este &eacute; o ponto de encontro digital de Jo&atilde;o Rodrigues. Os links abrem os respectivos perfis. Os n&uacute;meros e recordes p&uacute;blicos s&atilde;o registros informados pelo atleta, sem consulta &agrave; API do Strava. Se habilitado, o feed incorporado &eacute; fornecido diretamente pelo Strava, que pode processar dados dos visitantes conforme suas regras.</p><p>A calculadora e o desafio &ldquo;Corra contra o Jo&atilde;o&rdquo; fazem as contas no seu navegador. Este arquivo n&atilde;o inclui analytics, formul&aacute;rio de cadastro, cookies pr&oacute;prios ou armazenamento de seus c&aacute;lculos.</p><p>A foto &eacute; carregada da hospedagem do site. A hospedagem e as plataformas externas podem processar dados de acesso segundo suas pr&oacute;prias pol&iacute;ticas.</p><p>Cupons e percentuais s&atilde;o os divulgados no site anterior. A disponibilidade n&atilde;o &eacute; verificada automaticamente; as condi&ccedil;&otilde;es finais s&atilde;o as informadas por cada loja.</p></dialog>
+<dialog id="privacy-dialog" aria-labelledby="privacy-title"><div class="dialog-top"><h2 id="privacy-title">Sobre este site</h2><button class="dialog-close" data-close-dialog aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><p>Este &eacute; o ponto de encontro digital de Jo&atilde;o Rodrigues. Os links abrem os respectivos perfis. Os n&uacute;meros e recordes p&uacute;blicos s&atilde;o registros informados pelo atleta, sem consulta &agrave; API do Strava. Se habilitado, o feed incorporado &eacute; fornecido diretamente pelo Strava, que pode processar dados dos visitantes conforme suas regras.</p><p>Este site n&atilde;o inclui analytics, formul&aacute;rio de cadastro, cookies pr&oacute;prios ou armazenamento de dados de visitantes.</p><p>A foto &eacute; carregada da hospedagem do site. A hospedagem e as plataformas externas podem processar dados de acesso segundo suas pr&oacute;prias pol&iacute;ticas.</p><p>Cupons e percentuais s&atilde;o os divulgados no site anterior. A disponibilidade n&atilde;o &eacute; verificada automaticamente; as condi&ccedil;&otilde;es finais s&atilde;o as informadas por cada loja.</p></dialog>
 <dialog id="copy-dialog" aria-labelledby="copy-dialog-title"><div class="dialog-top"><h2 id="copy-dialog-title">Copiar manualmente</h2><button class="dialog-close" data-close-dialog aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><p>Seu navegador n&atilde;o permitiu a c&oacute;pia autom&aacute;tica. O texto est&aacute; selecionado abaixo: use Ctrl+C, Command+C ou a op&ccedil;&atilde;o Copiar do celular.</p><textarea id="manual-copy-text" class="manual-code" rows="3" readonly aria-label="Texto para copiar"></textarea></dialog>
 <script>
 'use strict';
@@ -650,6 +604,7 @@
     $('#calculate-label').textContent = mode === 'pace' ? 'Calcular meu ritmo' : 'Calcular meu tempo';
     invalidateResult();
   }
+  if (form) {
   $$('[data-mode]').forEach(tab => {
     tab.addEventListener('click', () => changeMode(tab.dataset.mode));
     tab.addEventListener('keydown', event => {
@@ -673,6 +628,7 @@
     if (await copyText(text)) notify('Resultado copiado. Bora para o pr\u00f3ximo km!');
   });
   calculate(false);
+  }
 
   $('#about-site').addEventListener('click', () => showDialog($('#privacy-dialog')));
   $$('[data-close-dialog]').forEach(button => button.addEventListener('click', () => {
